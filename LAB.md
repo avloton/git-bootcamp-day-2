@@ -123,6 +123,8 @@ pip install -r requirements.txt
 
 ## Финальный пуш
 
+Пуш сделан в ветку main.
+
 Терминал с пушем:
 
 ![git push](screenshots/04-push.png)
