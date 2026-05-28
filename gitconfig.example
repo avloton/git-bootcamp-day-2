@@ -1,0 +1,36 @@
+[user]
+        name = Anatoly Kanaev
+        email = your@email.com
+
+[core]
+        autocrlf = true
+        editor = code --wait
+[init]
+        defaultBranch = main
+[alias]
+        # Сокращения для частых команд
+    st = status
+    co = checkout
+    br = branch
+    cm = commit -m
+    aa = add --all
+
+    # Красивый граф истории — один из самых полезных
+    lg = log --oneline --graph --all --decorate
+    # История с датами и авторами - удобно для code review
+    ll = log --oneline --decorate
+
+    # Последний коммит — что в него вошло
+    last = log -1 HEAD --stat
+
+    # Отменить последний коммит, оставив изменения в рабочей директории
+    undo = reset HEAD~1 --mixed
+
+    # Показать все алиасы
+    aliases = config --get-regexp alias
+
+    # Список веток отсортированный по дате последнего коммита
+    brd = branch --sort=-committerdate
+
+    # Добавить в staging и сразу закоммитить с сообщением
+    cam = commit -am
